@@ -1,0 +1,14 @@
+DRIVER SOLUTION - Sitio web estático para GitHub Pages
+
+1. Extrae el ZIP.
+2. Sube index.html, styles.css, script.js y la carpeta assets a la raíz del repositorio.
+3. En GitHub abre Settings > Pages.
+4. Selecciona Deploy from a branch, branch main y carpeta / (root), y guarda.
+5. Espera la publicación y abre la URL de GitHub Pages.
+
+El sitio funciona como página estática. Los logos de plataformas se cargan desde Simple Icons CDN cuando hay conexión a internet; Picap aparece como distintivo tipográfico.
+Los testimonios no están inventados: la sección invita a enviar opiniones reales para publicarlas con autorización.
+DRIVER SOLUTION se presenta como servicio independiente, sin afiliación a las plataformas.
+
+
+LOGOS LOCALES: Los identificadores gráficos de plataformas están guardados en assets/logos/ y el index.html los carga desde esa carpeta, sin CDN externo. Son recreaciones gráficas de identificación, no archivos oficiales certificados de las marcas.
