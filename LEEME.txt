@@ -1,0 +1,20 @@
+DRIVER SOLUTION - Versión corregida para GitHub Pages
+
+CORRECCIÓN DE LOGOTIPOS:
+Los cinco gráficos de identificación (Uber, DiDi, inDrive, Yango y Picap) están
+incrustados directamente dentro de index.html. Ya no dependen de la carpeta
+assets/logos ni de un servidor externo para mostrarse.
+
+INSTALACIÓN:
+1. Extrae este ZIP.
+2. Sube TODO el contenido que está dentro (index.html, styles.css, script.js
+   y la carpeta assets) a la raíz del repositorio de GitHub.
+3. Si GitHub pregunta si deseas reemplazar archivos, acepta el reemplazo.
+4. En GitHub Pages utiliza la rama main y la carpeta /(root).
+5. Abre la página y actualízala. En Android puedes probar también en una
+   pestaña de incógnito si el navegador conserva la versión anterior.
+
+IMPORTANTE:
+Los gráficos incluidos son recreaciones visuales de identificación y no archivos
+oficiales certificados de las marcas. Los nombres y marcas pertenecen a sus
+respectivos titulares. DRIVER SOLUTION es un servicio independiente.
