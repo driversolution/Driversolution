@@ -1,0 +1,11 @@
+DRIVER SOLUTION - Actualización de precio
+
+CAMBIO REALIZADO:
+La tarjeta “Venta de cuentas” ahora muestra el precio de $190.000.
+Se conserva el botón de consulta por WhatsApp y el resto de la página.
+
+PUBLICACIÓN:
+1. Extrae este ZIP.
+2. Sube todo su contenido a la raíz del repositorio de GitHub.
+3. Reemplaza los archivos anteriores.
+4. Espera la actualización de GitHub Pages y recarga la página.
