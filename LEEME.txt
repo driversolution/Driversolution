@@ -1,0 +1,13 @@
+DRIVER SOLUTION - Actualización de servicios
+
+CAMBIO REALIZADO:
+Se reemplazó la tarjeta “Paquete de soporte técnico” por “Venta de cuentas”.
+La tarjeta ahora indica que el servicio es para cuentas de conductor y repartidor,
+muestra “Consultar” en lugar del precio anterior de equipos y abre WhatsApp para
+consultar disponibilidad y condiciones.
+
+PUBLICACIÓN:
+1. Extrae este ZIP.
+2. Sube todo su contenido a la raíz del repositorio de GitHub.
+3. Reemplaza los archivos anteriores.
+4. Espera la actualización de GitHub Pages y recarga la página.
